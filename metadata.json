@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix اليكس سات — Alex sakr",
+  "description": "ريموت كنترول ذكي ومرافق متكامل لأجهزة الرسيفر الفضائي والشبكات الهوائية (DVB-S2 / DVB-T2 / OpenWebif / SAT\u003eIP) — دعم فني 01280191772.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

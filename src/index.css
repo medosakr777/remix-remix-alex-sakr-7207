@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --surface-canvas: #F4F5F7;
+    --surface-panel: #FFFFFF;
+    --surface-subtle: #EAECEF;
+    --surface-border: #D9DFE7;
+    --text-primary: #111827;
+    --text-secondary: #4B5563;
+    --text-muted: #6B7280;
+    --accent: #D97706;
+    --accent-hover: #B45309;
+  }
+
+  .dark {
+    --surface-canvas: #0B0F14;
+    --surface-panel: #121821;
+    --surface-subtle: #1A2330;
+    --surface-border: #232F40;
+    --text-primary: #E7ECF2;
+    --text-secondary: #9AA6B6;
+    --text-muted: #707E92;
+    --accent: #F59E0B;
+    --accent-hover: #D97706;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile remote button press physics */
+.rc-key {
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, border-color 140ms ease;
+}
+
+.rc-key:active {
+  transform: scale(0.95);
+}
+
+/* Subtle broadcast screen motion */
+@keyframes kenBurnsSlow {
+  0% { transform: scale(1.0); }
+  50% { transform: scale(1.035); }
+  100% { transform: scale(1.0); }
+}
+
+.screen-motion {
+  animation: kenBurnsSlow 22s ease-in-out infinite;
+}
+
+@keyframes zapFlash {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.zap-flash {
+  animation: zapFlash 240ms ease-out forwards;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(112, 126, 146, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(112, 126, 146, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen-motion,
+  .zap-flash {
+    animation: none;
+  }
+  .rc-key {
+    transition: none;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.35rem);
+}

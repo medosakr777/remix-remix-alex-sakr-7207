@@ -1,0 +1,9 @@
+{
+	"appId": "com.alexsakr.sat",
+	"appName": "اليكس سات",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "http",
+		"cleartext": true
+	}
+}
