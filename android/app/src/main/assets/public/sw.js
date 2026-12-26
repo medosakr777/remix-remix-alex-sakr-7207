@@ -96,7 +96,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "e78066eb37e7bc5c19721e530be57cba"
   }, {
     "url": "index.html",
-    "revision": "f32fbed8c05c05ba82b5b4b65498b5cc"
+    "revision": "1be0169821fcc645ded4f93188be22f1"
   }, {
     "url": "favicon.ico",
     "revision": "d1c53bb8f96f1fc9945d86a9838affeb"
@@ -131,10 +131,10 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "src/assets/images/alex_football_cinema_logo_1798181245284.jpg",
     "revision": "58eb23bd746ce8aa5a1e106dbc412da8"
   }, {
-    "url": "assets/index-BazgAU0I.js",
+    "url": "assets/index-DRH-K2ik.js",
     "revision": null
   }, {
-    "url": "assets/index-9uPhzqfY.css",
+    "url": "assets/index-906F1ucb.css",
     "revision": null
   }, {
     "url": "assets/football_film_reel_art_1798181245708-BlFL0OwA.jpg",
