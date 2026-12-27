@@ -16,6 +16,6 @@
 1. ثبّت أدوات Capacitor:
    `npm install @capacitor/core @capacitor/cli @capacitor/android`
 2. أضف منصة أندرويد: `npx cap add android`
-3. ابنِ المشروع وانسخه إلى أندرويد: `npm run cap:sync`
+3. ابنِ المشروع وانسخه إلى أندرويد: `npm run. cap:sync`
 4. افتح المشروع في Android Studio: `npm run cap:open`
 5. من القائمة العلوية: **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
